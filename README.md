@@ -100,4 +100,4 @@ Run the cleaning notebook first, then the visualization and modeling notebook.
 - Add features such as building year and location.
 
 ## Author
-**Otegen Mukhammed Information Systems | SDU University**
+**Otegen Mukhammed | Information Systems | SDU University**
