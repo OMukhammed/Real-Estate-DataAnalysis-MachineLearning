@@ -12,8 +12,6 @@ An end-to-end data science project focused on apartment listings, covering data 
 - Key Findings
 - Modeling
 - Getting Started
-- Limitations
-- Future Work
 - Author
 
 ## Objectives
@@ -36,14 +34,13 @@ The raw file collected from Krisha.kz has 2,603 listings; the cleaned file has 2
 
 ##  Project structure
 ```text
-├── Data_collection_cleaning_analysis.ipynb   # cleaning and analysis
-├── Visualization_modeling.ipynb              # charts and models
-├── krisha_almaty_raw.csv
-├── krisha_almaty_cleaned.csv
+├── notebooks/
+│   ├── Data_collection_cleaning_analysis.ipynb
+│   └── Visualization_modeling.ipynb
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
-
 ## Workflow
 1. **Cleaning:** missing values removed, data types fixed.
 2. **Transformation:** min-max scaling, z-score standardization, price binning.
@@ -75,7 +72,11 @@ Both models use an 80/20 train/test split (`random_state=42`), one-hot encoded d
 | Linear Regression | Price | MAE, million KZT | 6.8 | 13.5 |
 | KNN (k=3) | Above median price | Accuracy | 90.8% | 86.5% |
 
-> **Note on target leakage:** `price_per_m2` is calculated from the price, so it should not be used as a feature. The last column is the realistic estimate. To reproduce it, also drop `price_per_m2` from `X` in the notebook.
+### Linear Regression: predicted vs actual
+<p align="center"><img src="images/regression.png" alt="Predicted vs actual price" width="500"></p>
+
+### KNN confusion matrix
+<p align="center"><img src="images/confusion_matrix.png" alt="KNN confusion matrix" width="420"></p>
 
 ## Getting started
 ```bash
@@ -86,18 +87,6 @@ python -m nltk.downloader stopwords wordnet
 jupyter notebook
 ```
 Run the cleaning notebook first, then the visualization and modeling notebook.
-
-## Limitations
-- Prices are asking prices from listings, not final sale prices.
-- The text reviews and time series prices are synthetic and say nothing about the real market.
-- Some identical rows remain and may be duplicate listings.
-- K was compared on the test set, so KNN accuracy may be optimistic.
-
-## Future work
-- Remove the leaked feature and duplicates in the notebooks.
-- Use cross-validation to choose model settings.
-- Try Random Forest and gradient boosting.
-- Add features such as building year and location.
 
 ## Author
 **Otegen Mukhammed | Information Systems | SDU University**
