@@ -20,7 +20,7 @@ An end-to-end data science project focused on apartment listings, covering data 
 3. Build a classification model to determine whether an apartment is priced above or below the median market price.
 
 ## Dataset
-The raw file collected from Krisha.kz has 2,603 listings; the cleaned file has 2,325 after removing rows with missing values.
+The raw file has 2,603 listings; the cleaned file has 2,325 after removing rows with missing values.
 
 | Column | Description |
 |---|---|
