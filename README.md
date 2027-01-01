@@ -2,9 +2,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-data%20analysis-150458) ![scikit-learn](https://img.shields.io/badge/scikit--learn-modeling-F7931E) ![Jupyter](https://img.shields.io/badge/Jupyter-notebook-F37626)
 
-An end-to-end data analysis project on apartment sale listings in Almaty, Kazakhstan, collected from [krisha.kz]: data cleaning, exploratory analysis, visualization and price modeling.
+An end-to-end data science project focused on apartment listings, covering data collection, cleaning, exploratory data analysis, visualization, and machine learning for property price prediction and classification.
 
-## 📌 Contents
+## Contents
 - Objectives
 - Dataset
 - Project Structure
@@ -22,7 +22,7 @@ An end-to-end data analysis project on apartment sale listings in Almaty, Kazakh
 3. Build a classification model to determine whether an apartment is priced above or below the median market price.
 
 ## Dataset
-The raw file has 2,603 listings; the cleaned file has 2,325 after removing rows with missing values.
+The raw file collected from Krisha.kz has 2,603 listings; the cleaned file has 2,325 after removing rows with missing values.
 
 | Column | Description |
 |---|---|
@@ -34,7 +34,7 @@ The raw file has 2,603 listings; the cleaned file has 2,325 after removing rows 
 | `district` | City district |
 | `price_per_m2` | `price_kzt / area_total` |
 
-## 📁 Project structure
+##  Project structure
 ```text
 ├── Data_collection_cleaning_analysis.ipynb   # cleaning and analysis
 ├── Visualization_modeling.ipynb              # charts and models
@@ -99,5 +99,5 @@ Run the cleaning notebook first, then the visualization and modeling notebook.
 - Try Random Forest and gradient boosting.
 - Add features such as building year and location.
 
-## 👤 Author
+## Author
 **Otegen Mukhammed Information Systems | SDU University**
