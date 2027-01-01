@@ -5,21 +5,21 @@
 An end-to-end data analysis project on apartment sale listings in Almaty, Kazakhstan, collected from [krisha.kz]: data cleaning, exploratory analysis, visualization and price modeling.
 
 ## 📌 Contents
-- [Objectives](#-objectives)
-- [Dataset](#-dataset)
-- [Project structure](#-project-structure)
-- [Workflow](#-workflow)
-- [Key findings](#-key-findings)
-- [Modeling](#-modeling)
-- [Getting started](#-getting-started)
-- [Limitations](#-limitations)
-- [Future work](#-future-work)
-- [Author](#-author)
+- Objectives
+- Dataset
+- Project Structure
+- Workflow
+- Key Findings
+- Modeling
+- Getting Started
+- Limitations
+- Future Work
+- Author
 
 ## Objectives
-1. Understand how apartment prices differ across Almaty districts and apartment sizes.
-2. Predict the price of an apartment from its characteristics.
-3. Classify whether a listing is priced above or below the median.
+1. Analyze how apartment prices vary across districts and apartment sizes.
+2. Develop machine learning models to predict apartment prices based on property characteristics.
+3. Build a classification model to determine whether an apartment is priced above or below the median market price.
 
 ## Dataset
 The raw file has 2,603 listings; the cleaned file has 2,325 after removing rows with missing values.
@@ -77,7 +77,7 @@ Both models use an 80/20 train/test split (`random_state=42`), one-hot encoded d
 
 > **Note on target leakage:** `price_per_m2` is calculated from the price, so it should not be used as a feature. The last column is the realistic estimate. To reproduce it, also drop `price_per_m2` from `X` in the notebook.
 
-## 🚀 Getting started
+## Getting started
 ```bash
 git clone https://github.com/OMukhammed/Real-Estate-DataAnalysis-MachineLearning.git
 cd Real-Estate-DataAnalysis-MachineLearning
