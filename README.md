@@ -34,6 +34,9 @@ The raw file collected from Krisha.kz has 2,603 listings; the cleaned file has 2
 
 ##  Project structure
 ```text
+├── images/
+│   ├── regression.png
+│   └── confusion_matrix.png
 ├── notebooks/
 │   ├── Data_collection_cleaning_analysis.ipynb
 │   └── Visualization_modeling.ipynb
@@ -72,7 +75,7 @@ Both models use an 80/20 train/test split (`random_state=42`), one-hot encoded d
 | Linear Regression | Price | MAE, million KZT | 6.8 | 13.5 |
 | KNN (k=3) | Above median price | Accuracy | 90.8% | 86.5% |
 
-### Linear Regression: predicted vs actual
+### Linear Regression
 <p align="center"><img src="images/regression.png" alt="Predicted vs actual price" width="500"></p>
 
 ### KNN confusion matrix
